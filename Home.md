@@ -42,3 +42,6 @@ https://citizenlab.org/
 
 Krebs on Security:
 https://krebsonsecurity.com/
+
+Nation State Phishing attack:
+https://medium.com/amnesty-insights/operation-kingphish-uncovering-a-campaign-of-cyber-attacks-against-civil-society-in-qatar-and-aa40c9e08852#.pzzwmpj53

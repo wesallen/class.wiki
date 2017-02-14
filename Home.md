@@ -34,3 +34,5 @@ https://www.exploit-db.com/google-hacking-database/
 Citizen Lab:
 https://citizenlab.org/
 
+Krebs on Security:
+https://krebsonsecurity.com/

@@ -12,6 +12,12 @@ https://ssd.eff.org/en/module/introduction-threat-modeling
 DBIR
 http://www.verizonenterprise.com/verizon-insights-lab/dbir/
 
+Sans top 20:
+https://www.cisecurity.org/critical-controls/
+
+ASD top 4:
+https://www.asd.gov.au/infosec/mitigationstrategies
+
 password managers
 https://1password.com/
 http://keepass.info/
